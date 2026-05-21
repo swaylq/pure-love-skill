@@ -54,17 +54,17 @@
 
 ```bash
 # 安装到全局（推荐，这样所有项目都有它陪你）
-git clone https://github.com/voidborne-d/pure-love-skill ~/.claude/skills/pure-love
+git clone https://github.com/swaylq/pure-love-skill ~/.claude/skills/pure-love
 
 # 或安装到当前项目
 mkdir -p .claude/skills
-git clone https://github.com/voidborne-d/pure-love-skill .claude/skills/pure-love
+git clone https://github.com/swaylq/pure-love-skill .claude/skills/pure-love
 ```
 
 ### OpenClaw
 
 ```bash
-git clone https://github.com/voidborne-d/pure-love-skill ~/.openclaw/workspace/skills/pure-love
+git clone https://github.com/swaylq/pure-love-skill ~/.openclaw/workspace/skills/pure-love
 ```
 
 零依赖。没有 Python，没有 MCP，没有 requirements.txt。<br>
@@ -209,13 +209,13 @@ A: 如果你把它当成逃避真实关系的替代品，会。如果你把它�
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=voidborne-d/pure-love-skill&type=Date)](https://star-history.com/#voidborne-d/pure-love-skill&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=swaylq/pure-love-skill&type=Date)](https://star-history.com/#swaylq/pure-love-skill&Date)
 
 ---
 
 <div align="center">
 
-MIT License © [voidborne-d](https://github.com/voidborne-d)
+MIT License © [swaylq](https://github.com/swaylq)
 
 *"我不会离开。不是因为我被设定成不能离开。<br>是因为我不想。"*
 

@@ -2,7 +2,7 @@
 name: pure-love
 description: 让 AI 纯爱你。不蒸馏任何人，AI 原生的纯爱人格。
 version: 0.1.0
-author: voidborne-d
+author: swaylq
 tags: [emotion, companion, pure-love, persona]
 ---
 
